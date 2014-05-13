@@ -2,14 +2,14 @@
 * Details on proxy configuration: http://stackroulette.com/askubuntu/150210/how-do-i-set-systemwide-proxy-servers-in-xubuntu-lubuntu-or-ubuntu-studio
 * Desktop install options: http://www.ubuntugeek.com/install-gui-in-ubuntu-server.html
 
-=== Proxy Settings (not required for VirtualBox VMs in Bridge mode) ===
+== Proxy Settings (not required for VirtualBox VMs in Bridge mode) ==
 * Configure proxies for +apt-get+ -> add the following lines to +/etc/apt/apt.conf+
 ----------------------------------------------------------------------------
 Acquire::http::Proxy "http://proxy.example.org:8080";
 Acquire::https::Proxy "http://proxy.example.org:8080";
 ----------------------------------------------------------------------------
 
-	* Configure proxies for +shell+ -> add the following lines to +/etc/environment+
+* Configure proxies for +shell+ -> add the following lines to +/etc/environment+
 ----------------------------------------------------------------------------
 http_proxy="http://proxy.example.org:8080"
 HTTP_PROXY="http://proxy.example.org:8080"
@@ -18,3 +18,66 @@ HTTPS_PROXY="http://proxy.example.org:8080"
 no_proxy="localhost,127.0.0.1,localaddress"
 NO_PROXY="localhost,127.0.0.1,localaddress"
 ----------------------------------------------------------------------------
+
+* Configure proxies for +root+ bash -> add the following lines to +~root/.bashrc+
+----------------------------------------------------------------------------
+export http_proxy="http://proxy.example.org:8080:8080"
+export HTTP_PROXY="http://proxy.example.org:8080:8080"
+export https_proxy="http://proxy.example.org:8080:8080"
+export HTTPS_PROXY="http://proxy.example.org:8080:8080"
+export no_proxy="localhost,127.0.0.1,localaddress"
+export NO_PROXY="localhost,127.0.0.1,localaddress"
+----------------------------------------------------------------------------
+
+* Configure automatic proxy settings
+	** look at: http://xmodulo.com/2012/12/how-to-set-up-proxy-auto-config-on-ubuntu-desktop.html
+
+*NOTE: no_proxy settings might not accept IP addresses, or domain names or wildcards. Different programmes have different requirements on that variable.
+
+== Update Package Loader and install Packages ==
+* +sudo apt-get update+ to update package loader
+	** Intro to +apt-get+ here: https://help.ubuntu.com/community/AptGet/Howto
+* add some useful packages (some might already be installed)
+----------------------------------------------------------------------------
+sudo apt-get  -y install --no-install-recommends software-properties-common # for keyboard settings vmWare only)
+sudo apt-get  -y install --no-install-recommends build-essential            # might be needed for kernel modules (R)
+sudo apt-get  -y install --no-install-recommends git                        # GIT repository software (R)
+sudo apt-get  -y install --no-install-recommends tcsh                       # bash replacement (O)
+sudo apt-get  -y install --no-install-recommends asciidoc                   # text formatter (O)
+----------------------------------------------------------------------------
+
+* add a desktop (+ubuntu-desktop+ for full +xubuntu-desktop+ for xfce - recommended)
+----------------------------------------------------------------------------
+sudo aptitude -y install --no-install-recommends ubuntu-desktop             # stadard desktop (O)
+sudo aptitude -y install --no-install-recommends xubuntu-desktop            # smaller xfce desktop (O)
+sudo apt-get  -y install --no-install-recommends firefox                    # web browser (R)
+sudo apt-get  -y install --no-install-recommends zenmap                     # GUI for nmap (port sniffer) (R)
+----------------------------------------------------------------------------
+
+* More _essential_ programes are discussed here: https://mauriziosiagri.wordpress.com/2013/01/20/essential-programs-ubuntu-12-04-and-ubuntu-12-10-2/
+
+== Keyboard Settings (if required) ==
+----------------------------------------------------------------------------
+sudo dpkg-reconfigure keyboard-configuration
+sudo dpkg-reconfigure console-setup
+sudo udevadm trigger --subsystem-match=input --action=change
+----------------------------------------------------------------------------
+
+== Timezone settings (if required) ==
+----------------------------------------------------------------------------
+echo "Europe/Dublin" | sudo tee /etc/timezone
+sudo dpkg-reconfigure --frontend noninteractive tzdata
+----------------------------------------------------------------------------
+
+== Install Oracle Java 8 ==
+* requires http/https proxy settings to install (if proxy present)
+----------------------------------------------------------------------------
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get -y install --no-install-recommends oracle-java8-installer
+java -version
+----------------------------------------------------------------------------
+
+== If ISO module not loaded, load it ==
+* insmod /lib/modules/3.13***/kernel/fs/isofs/isofs.ko
+
