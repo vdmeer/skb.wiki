@@ -1,0 +1,20 @@
+== More Information ==
+* Details on proxy configuration: http://stackroulette.com/askubuntu/150210/how-do-i-set-systemwide-proxy-servers-in-xubuntu-lubuntu-or-ubuntu-studio
+* Desktop install options: http://www.ubuntugeek.com/install-gui-in-ubuntu-server.html
+
+=== Proxy Settings (not required for VirtualBox VMs in Bridge mode) ===
+* Configure proxies for +apt-get+ -> add the following lines to +/etc/apt/apt.conf+
+----------------------------------------------------------------------------
+Acquire::http::Proxy "http://proxy.example.org:8080";
+Acquire::https::Proxy "http://proxy.example.org:8080";
+----------------------------------------------------------------------------
+
+	* Configure proxies for +shell+ -> add the following lines to +/etc/environment+
+----------------------------------------------------------------------------
+http_proxy="http://proxy.example.org:8080"
+HTTP_PROXY="http://proxy.example.org:8080"
+https_proxy="http://proxy.example.org:8080"
+HTTPS_PROXY="http://proxy.example.org:8080"
+no_proxy="localhost,127.0.0.1,localaddress"
+NO_PROXY="localhost,127.0.0.1,localaddress"
+----------------------------------------------------------------------------
