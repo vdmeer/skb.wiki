@@ -1,4 +1,5 @@
-== More Information ==
+More Information
+~~~~~~~~~~~~~~~~
 * Details on proxy configuration: http://stackroulette.com/askubuntu/150210/how-do-i-set-systemwide-proxy-servers-in-xubuntu-lubuntu-or-ubuntu-studio
 * Desktop install options: http://www.ubuntugeek.com/install-gui-in-ubuntu-server.html
 
