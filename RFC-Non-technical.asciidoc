@@ -5,7 +5,7 @@ Poems
 * *RFC 527* _ARPAWOCKY_, by R. Merryman, May 1973 - [ http://tools.ietf.org/html/rfc527[html] | http://tools.ietf.org/rfc/rfc527.txt[txt] ]
 * *RFC 968* _Twas the night before start-up_, by V.G. Cerf, December 1985 - [ http://tools.ietf.org/html/rfc968[html] | http://tools.ietf.org/rfc/rfc968.txt[txt] ]
 * *RFC 1121* _Act one - the poems_, by J. Postel, L. Kleinrock, V.G. Cerf, B. Boehm, September 1989 - [ http://tools.ietf.org/html/rfc1121[html] | http://tools.ietf.org/rfc/rfc1121.txt[txt] ]
-* *RFC 1300* _Remembrances of Things Past_, by S. Greenfield, February 1992 - [ http://tools.ietf.org/html/rfcv[html] | http://tools.ietf.org/rfc/rfc1300.txt[txt] ]
+* *RFC 1300* _Remembrances of Things Past_, by S. Greenfield, February 1992 - [ http://tools.ietf.org/html/rfc1300[html] | http://tools.ietf.org/rfc/rfc1300.txt[txt] ]
 
 Fun
 ~~~
