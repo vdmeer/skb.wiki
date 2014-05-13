@@ -34,7 +34,7 @@ Guideliness
 * RFC 2901* _Guide to Administrative Procedures of the Internet Infrastructure_, by Z. Wenzel, J. Klensin, R. Bush, S. Huter, 2002 - [ http://tools.ietf.org/html/rfc2901[html] | http://tools.ietf.org/rfc/rfc2901.txt[txt] ]
 * RFC 3184* _IETF Guidelines for Conduct_, by S. Harris, 2001 - [ http://tools.ietf.org/html/rfc3184[html] | http://tools.ietf.org/rfc/rfc3184.txt[txt] ]
 * RFC 3227* _Guidelines for Evidence Collection and Archiving_, by D. Brezinski, T. Killalea, 2002 - [ http://tools.ietf.org/html/rfc3227[html] | http://tools.ietf.org/rfc/rfc3227.txt[txt] ]
-* RFC 3283: _, Guide to Internet Calendaring_, by B. Mahoney, G. Babics, A. Taler, 2002 - [ http://tools.ietf.org/html/rfc3283[html] | http://tools.ietf.org/rfc/rfc3283.txt[txt] ]
+* RFC 3283* _Guide to Internet Calendaring_, by B. Mahoney, G. Babics, A. Taler, 2002 - [ http://tools.ietf.org/html/rfc3283[html] | http://tools.ietf.org/rfc/rfc3283.txt[txt] ]
 * RFC 3439* _Some Internet Architectural Guidelines and Philosophy_, by D. Meyer, 2002 - [ http://tools.ietf.org/html/rfc3439[html] | http://tools.ietf.org/rfc/rfc3439.txt[txt] ]
 * RFC 3470* _Guidelines for the Use of Extensible Markup Language (XML) within IETF Protocols_, by S. Hollenbeck, M. Rose, L. Masinter, 2003 - [ http://tools.ietf.org/html/rfc3470[html] | http://tools.ietf.org/rfc/rfc3470.txt[txt] ]
 * RFC 4181* _Guidelines for Authors and Reviewers of MIB Documents_, by C. Heard, Ed., 2005 - [ http://tools.ietf.org/html/rfc4181[html] | http://tools.ietf.org/rfc/rfc4181.txt[txt] ]
