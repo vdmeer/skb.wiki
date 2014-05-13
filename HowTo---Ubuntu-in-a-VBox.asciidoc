@@ -1,0 +1,20 @@
+== Pre-Install ==
+* for 64-bit support: activate VT-x in BIOS
+
+== Software ==
+* VirtualBox (Oracle): https://www.virtualbox.org/
+* Ubuntu: http://www.ubuntu.com
+	** Minimal ISO: https://help.ubuntu.com/community/Installation/MinimalCD
+* vmPlayer (vmWare): https://my.vmware.com/web/vmware/downloads
+
+== Install Visualization Environment ==
+* VirtualBox
+	** has full mouse support, shared folders work out of the box
+	** graphics require a bit of learning, but work good
+	** when in seamless mode, windows cannot be moved between monitors
+	** network out-of-the-box w/o any requirements for proxy settings
+	** if host network card is changed (e.g. from fixed to WiFi), then VMs need change in settings when in bridge mode
+* VM Player
+	** has limited support for mouse and in 6.0.2 shared folders do not work
+	** graphics are quite good and manual cloning is easy
+	** network out-of-the-box but requires proxy settings
