@@ -50,13 +50,35 @@
 
 ==== Install Guest Additions ====
 	* Configure Ubuntu for proxies, install some desktop (see below for details)
-	* Install Guest Additions
+	* Install Guest Additions (skip 7 if you want to keep iso)
 ----------------------------------------------------------------------------
-sudo -i
-apt-get install --no-installs-recommends virtualbox-guest-additions-iso  # get the ISO
-mkdir /media/ga                                                          # create mount point and mount
-mount /use/share/virtualbox/VBoxGuestAdditions.iso /media/ga
-cd /media/ga
-./VBoxLinuxAdditions.run                                                 # run install
-apt-get remove virtualbox-guest-additions-iso                            # remove the iso (skip to keep)
+1# sudo -i
+2# apt-get install --no-installs-recommends virtualbox-guest-additions-iso
+3# mkdir /media/ga
+4# mount /use/share/virtualbox/VBoxGuestAdditions.iso /media/ga
+5# cd /media/ga
+6# ./VBoxLinuxAdditions.run
+7# apt-get remove virtualbox-guest-additions-iso
 ----------------------------------------------------------------------------
+
+== Using vmPlayer (not recommended) ==
+* Run VM Player
+* "Create New Virtual Machine" using the Ubuntu 14.0.4 LTS image
+* Chose uid/pw (remember pw!)
+* Use 20GB disc space and split over multiple files if wanted
+* Customise hardware: _remove_ printer, USB
+* NIC: use bridge mode for full IP access
+* Once Ubuntu is installed, shutdown the VM
+* Configure VM: _remove_ all CD/DVD (Windows _might_ (_will_) bluescreen otherwise)
+* Play VM, login
+
+=== Clone a VM in VM Player ===
+* say the guests is called +GUEST01+ and the new image is called +NEW02+
+* copy +GUEST01/\*.vmdk+ and +GUES01/*.vmx+ to +NEW02+
+* rename the files in +NEW02+ from +GUEST01.\*+ to +NEW02.*+
+* edit +NEW02.vmx+ and +NEW02.vmdk+ changing all +GUES01+ to +NEW02+
+* play the +NEW02+ in VM Player player will ask if you did move or copy the image, select copy
+* done, you now have 2 images: +GUEST01+ and +NEW02+
+* More information an discussions
+	** http://xmodulo.com/2013/01/how-to-clone-or-copy-vmware-player-vm.html
+	** http://www.dedoimedo.com/computers/vmware-server-clone-machine.html
