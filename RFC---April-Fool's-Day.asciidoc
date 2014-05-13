@@ -4,4 +4,4 @@ Almost every year there is one (or more) RFCs for April fool’s day. Watch out 
 
 
 
-* RFC 112: "User/Server Site Protocol: Network Host Questionnaire", by T.C. O’Sullivan, 1971 - tools.ietf.org/html/rfc0112[html] http://tools.ietf.org/rfc/rfc112.txt[txt]
+* RFC 112: "User/Server Site Protocol: Network Host Questionnaire", by T.C. O’Sullivan, 1971 - http://tools.ietf.org/html/rfc0112[html] http://tools.ietf.org/rfc/rfc112.txt[txt]
