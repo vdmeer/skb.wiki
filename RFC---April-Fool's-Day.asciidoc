@@ -1,0 +1,7 @@
+Here is a list of RFCs published on April fool's day between 1971 and 2010.
+
+Almost every year there is one (or more) RFCs for April fool’s day. Watch out for the publication on "April 1" in the https://www.rfc-editor.org/rfc-index.html[RFC index], all _normal_ RFCs do not carry the day of publication, only the month.
+
+
+
+* RFC 112: "User/Server Site Protocol: Network Host Questionnaire", by T.C. O’Sullivan, 1971
