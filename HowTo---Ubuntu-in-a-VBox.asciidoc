@@ -18,3 +18,45 @@
 	** has limited support for mouse and in 6.0.2 shared folders do not work
 	** graphics are quite good and manual cloning is easy
 	** network out-of-the-box but requires proxy settings
+
+== Using VirtualBox (what I use) ==
+=== Create a new image in VirtualBox ===
+* Run VirtualBox
+* Select "New"
+* Name the image ("Ubuntu Base"), type: "Linux", version: "Ubuntu (64 bit)
+* give it 1GB memory (2GB for DevStack)
+* Create a new virtual Hard drive for the VM (or use an existing one if applicable)
+* Use default HD file type
+* Use dynamic allocation of HD
+* Give the HD 20 GB virtual size
+* Create
+* Change settings for VM
+	** in "Storage" add the Ubuntu ISO image as CD (better use Minimal ISO)
+	** click on "Controller: IDE", add CD, chose disc, select ISO image
+	** OK the settings
+* Power On the VM and go through installation of Ubuntu (Server.iso)
+	** Use English, Ireland
+	** Manually select keyboard layout
+	** set hostname (ubuntu)
+	** set Full Name (Boyne Project Open Stack Server)
+	** set uid (***)
+	** set pw (***)
+	** don't encrypt home directory
+	** use default disk layout (write change to disk when satisfied)
+	** no automatic updates
+	** don't add any other install software
+* Reboot once finished
+	** in the W7 windows menu, select Devices and then set Clipboard and Drag'n Drop to bidirectional
+
+==== Install Guest Additions ====
+	* Configure Ubuntu for proxies, install some desktop (see below for details)
+	* Install Guest Additions
+----------------------------------------------------------------------------
+sudo -i
+apt-get install --no-installs-recommends virtualbox-guest-additions-iso  # get the ISO
+mkdir /media/ga                                                          # create mount point and mount
+mount /use/share/virtualbox/VBoxGuestAdditions.iso /media/ga
+cd /media/ga
+./VBoxLinuxAdditions.run                                                 # run install
+apt-get remove virtualbox-guest-additions-iso                            # remove the iso (skip to keep)
+----------------------------------------------------------------------------
