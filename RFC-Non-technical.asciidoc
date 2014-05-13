@@ -20,8 +20,8 @@ Half and half
 
 Anecdotal
 ~~~~~~~~~
-* the first RFC to address the Future Internet (in 2009/2010 one of the hot topics) dates December 1991 (RFC 1287) - [ http://tools.ietf.org/html/rfc1287[html] | http://tools.ietf.org/rfc/rfc1287.txt[txt] ]
-* RFC 5143 dated February 2008 is obsoleted by RFC 4842 dated April 2007 - [ http://tools.ietf.org/html/rfc5143[html] | http://tools.ietf.org/rfc/rfc5143.txt[txt] ]
+* *RFC 1287* the first RFC to address the Future Internet (in 2009/2010 one of the hot topics) dates December 1991 (RFC 1287) - [ http://tools.ietf.org/html/rfc1287[html] | http://tools.ietf.org/rfc/rfc1287.txt[txt] ]
+* *RFC 5143* dated February 2008 is obsoleted by RFC 4842 dated April 2007 - [ http://tools.ietf.org/html/rfc5143[html] | http://tools.ietf.org/rfc/rfc5143.txt[txt] ]
 
 Misc
 ~~~~
