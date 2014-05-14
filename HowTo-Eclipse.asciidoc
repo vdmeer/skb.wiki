@@ -9,7 +9,7 @@ Features
 
 Plugins
 ~~~~~~~
-. Install the Findbugs (optional)
+. Install the Findbugs
     * create a new download site: FindBugs - http://findbugs.cs.umd.edu/eclipse
     * install Findbugs from there
 . Logback Beagle View
@@ -17,11 +17,11 @@ Plugins
     * install the Nebula Grid Feature feature from there
     * create a new download site: Logback-beagle - http://logback.qos.ch/p2/
     * install Logback Beagle from there
-. Install the ANTLR4 IDE (optional, required for re-building code based on ANTLR grammars)
+. ANTLR4 IDE
     * Go to https://github.com/jknack/antlr4ide and follow the install instructions there
-    * Configure the project using ANTLR (e.g. PEL)
+    * Configure the project using ANTLR
       ** Enable project specific settings
-      ** Change the target directory, e.g. for PEL to +./src/main/java/com/ericsson/parse/dpi/pel/gen+
-. Install the Structure101 plugin (optional, required to stay conform to SAHARA architecture, not yet working for Java 8)
+      ** Change the target directory, e.g. for FOO +./src/main/java/org/foo/parse/gen+
+. Structure101
     * create a new download site: Structure101 - http://structure101.com/binaries/eclipse
     * install Structure101 plugin from there
