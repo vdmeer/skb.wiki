@@ -1,3 +1,21 @@
-
 == JSON Schema ==
 * https://github.com/fge/json-schema-validator
+
+== Security ==
+* https://github.com/WhisperSystems/TextSecure
+
+== ANTLR ==
+* ANTLR4 https://github.com/antlr/antlr4
+* ANTLR 4 Eclipse Plugin https://github.com/jknack/antlr4ide
+
+== JavaScript ==
+* Moment (Time/Date) https://github.com/moment/moment
+
+== Graphics ==
+* https://github.com/nytlabs/streamtools
+
+== Misc ==
+* ML Cheat Sheet https://github.com/Emore/mlcheatsheet
+* WebSocket implementation for Java https://github.com/TooTallNate/Java-WebSocket
+* Android Book Catalogue https://github.com/eleybourn/Book-Catalogue
+* MVEL https://github.com/mvel/mvel
