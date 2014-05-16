@@ -13,6 +13,7 @@
 
 == Graphics ==
 * https://github.com/nytlabs/streamtools
+* https://github.com/freehep/freehep-vectorgraphics
 
 == Misc ==
 * ML Cheat Sheet https://github.com/Emore/mlcheatsheet
