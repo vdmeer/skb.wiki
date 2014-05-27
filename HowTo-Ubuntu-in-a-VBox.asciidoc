@@ -19,7 +19,7 @@
 	** graphics are quite good and manual cloning is easy
 	** network out-of-the-box but requires proxy settings
 
-== Using VirtualBox (what I use) ==
+== Using VirtualBox (what do I use) ==
 === Create a new image in VirtualBox ===
 * Run VirtualBox
 * Select "New"
@@ -61,7 +61,7 @@
 7# apt-get remove virtualbox-guest-additions-iso
 ----------------------------------------------------------------------------
 
-== Using vmPlayer (not recommended) ==
+== Using vmPlayer (what I used to use) ==
 * Run VM Player
 * "Create New Virtual Machine" using the Ubuntu 14.0.4 LTS image
 * Chose uid/pw (remember pw!)
