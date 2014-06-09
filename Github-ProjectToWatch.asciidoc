@@ -23,5 +23,5 @@
 * ASCIIDOC 2 PDF converter https://github.com/TSSG/asciidoc2html-pdf
 * AsciiDoctor https://github.com/asciidoctor/asciidoctor
 
-RINA
+== RINA ==
 * Simulator https://github.com/kvetak/RINA
