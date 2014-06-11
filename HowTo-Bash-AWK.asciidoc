@@ -3,3 +3,4 @@ Links
 * Variable Mangling in Bash with String Operators: http://www.linuxjournal.com/article/8919
 * Advanced Bash-Scripting Guide http://www.tldp.org/LDP/abs/html/abs-guide.html#SOURCEREF
 * AWK One Liners http://www.catonmat.net/blog/wp-content/uploads/2008/09/awk1line.txt
+* Translate between bash and tcsh commands http://joelinoff.com/blog/?page_id=235
