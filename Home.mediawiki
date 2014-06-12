@@ -1,16 +1,16 @@
 == HowTo Pages ==
-* [[HowTo-Bash-AWK]]
-* [[HowTo-Conference-Workshop-Sessions]]
-* [[HowTo-Eclipse]]
-* [[HowTo-Ubuntu-Configuration]]
-* [[HowTo-Ubuntu-in-a-VBox]]
+* [[HowTo-Bash-AWK|Bash, TCSH and AWK]]
+* [[HowTo-Conference-Workshop-Sessions|Sessions for Conferences and Workshops]]
+* [[HowTo-Eclipse|Eclipse Related]]
+* [[HowTo-Ubuntu-Configuration|Ubuntu Configuration]]
+* [[HowTo-Ubuntu-in-a-VBox|Ubunut in a VirtualBox or vmWare]]
 
 == Non-technical IETF RFCs ==
-* [[RFC-April-Fool's-Day]]
-* [[RFC-Non-technical]]
+* [[RFC-April-Fool's-Day|RFCs published on April 1st]]
+* [[RFC-Non-technical|Non-technical RFCs]]
 
 == Miscellaneous ==
-* [[Github-ProjectToWatch]]
+* [[Github-ProjectToWatch|Github Projects I am interested in]]
 
 == Java Related ==
-* [[Java-Classpath-Scripting]]
+* [[Java-Classpath-Scripting|DOS/BATCH script for Java classpath generation]]
