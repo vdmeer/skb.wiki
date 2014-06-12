@@ -4,6 +4,7 @@
 * [[HowTo-Eclipse|Eclipse Related]]
 * [[HowTo-Ubuntu-Configuration|Ubuntu Configuration]]
 * [[HowTo-Ubuntu-in-a-VBox|Ubunut in a VirtualBox or vmWare]]
+* [[HowTo-UTF-8-Support-in-Java-and-Console|UTF-8 support in Java and Console]]
 
 == Non-technical IETF RFCs ==
 * [[RFC-April-Fool's-Day|RFCs published on April 1st]]
@@ -14,3 +15,4 @@
 
 == Java Related ==
 * [[Java-Classpath-Scripting|DOS/BATCH script for Java classpath generation]]
+* [[HowTo-UTF-8-Support-in-Java-and-Console|UTF-8 support in Java and Console]]
