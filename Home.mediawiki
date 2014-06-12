@@ -1,6 +1,5 @@
-Welcome to the skb wiki!
 
-== HowTo Pages==
+== HowTo Pages ==
 * [[HowTo-Bash-AWK]]
 * [[HowTo-Conference-Workshop-Sessions]]
 * [[HowTo-Eclipse]]
