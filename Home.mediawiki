@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 == HowTo Pages ==
 * [[HowTo-Bash-AWK]]
 * [[HowTo-Conference-Workshop-Sessions]]
