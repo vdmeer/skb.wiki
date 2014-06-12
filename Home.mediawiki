@@ -1,3 +1,16 @@
 Welcome to the skb wiki!
 
+== HowTo Pages==
+[[HowTo-Bash-AWK]]
+[[HowTo-Conference-Workshop-Sessions]]
+[[HowTo-Eclipse]]
+[[HowTo-Ubuntu-Configuration]]
+[[HowTo-Ubuntu-in-a-VBox]]
+
+== Non-technical IETF RFCs ==
+[[RFC-April-Fool's-Day]]
+[[RFC-Non-technical]]
+
+== Miscellaneous ==
 [[Github-ProjectToWatch]]
+[[Java-Classpath-Scripting]]
