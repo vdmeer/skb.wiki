@@ -55,7 +55,7 @@
 1# sudo -i
 2# apt-get install --no-install-recommends virtualbox-guest-additions-iso
 3# mkdir /media/ga
-4# mount /use/share/virtualbox/VBoxGuestAdditions.iso /media/ga
+4# mount /usr/share/virtualbox/VBoxGuestAdditions.iso /media/ga
 5# cd /media/ga
 6# ./VBoxLinuxAdditions.run
 7# apt-get remove virtualbox-guest-additions-iso
