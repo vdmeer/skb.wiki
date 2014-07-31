@@ -61,6 +61,9 @@
 7# apt-get remove virtualbox-guest-additions-iso
 ----------------------------------------------------------------------------
 
+If mounting +vboxsf+ does not work check the link for +mount.vboxsf+ in +/sbin+. It might point to +/usr/lib/...+, which does not exist. Set it to +/opt/VBoxGuestAdditions-4.3.10/lib/VBoxGuestAdditions/mount.vboxsf+ (change the version to the VBox version you are using).
+
+
 == Using vmPlayer (what I used to use) ==
 * Run VM Player
 * "Create New Virtual Machine" using the Ubuntu 14.0.4 LTS image
