@@ -1,6 +1,9 @@
 == JSON Schema ==
 * https://github.com/fge/json-schema-validator
 
+== JSON Editor ==
+* https://github.com/jdorn/json-editor
+
 == Security ==
 * https://github.com/WhisperSystems/TextSecure
 
