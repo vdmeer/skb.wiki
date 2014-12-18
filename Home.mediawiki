@@ -1,5 +1,5 @@
 == HowTo Pages ==
-* [[HowTo-Bash-AWK|Bash, TCSH and AWK]]
+* [[HowTo-Bash-AWK|Bash, TCSH, SED and AWK]]
 * [[HowTo-Conference-Workshop-Sessions|Sessions for Conferences and Workshops]]
 * [[HowTo-Eclipse|Eclipse Related]]
 * [[HowTo-Ubuntu-Configuration|Ubuntu Configuration]]
