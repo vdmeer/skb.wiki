@@ -1,2 +1,3 @@
 * Meridith L. Patterson: The Science of Insecurity. 28c3, Dec 2011, youtube: https://www.youtube.com/watch?v=3kEfedtQVOY
 * Cory Doctorow: The coming war on general computation. 28c3, Dec 2011, youtube: https://www.youtube.com/watch?v=yYqkU1y0AYc
+* Terence Parr: Why program by hand in five days what you could spend five years of your life automating? Code Generation, May 2011, infoq: http://www.infoq.com/presentations/Automation-DSL
