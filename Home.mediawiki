@@ -11,6 +11,7 @@
 * [[RFC-Non-technical|Non-technical RFCs]]
 
 == Miscellaneous ==
+* [[Technical Presentations to watch|Technical Presentations]]
 * [[Github-ProjectToWatch|Github Projects I am interested in]]
 
 == Java Related ==
