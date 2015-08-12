@@ -26,6 +26,7 @@
 * ASCIIDOC 2 PDF converter https://github.com/TSSG/asciidoc2html-pdf
 * AsciiDoctor https://github.com/asciidoctor/asciidoctor
 * DoxyGen https://github.com/doxygen/doxygen.git
+* Jline2 : https://github.com/jline/jline2
 
 == RINA ==
 * Simulator https://github.com/kvetak/RINA
