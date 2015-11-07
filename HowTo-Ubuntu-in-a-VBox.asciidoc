@@ -3,6 +3,7 @@
 
 == Software ==
 * VirtualBox (Oracle): https://www.virtualbox.org/
+	** Guest Edition downloads: http://download.virtualbox.org/virtualbox
 * Ubuntu: http://www.ubuntu.com
 	** Minimal ISO: https://help.ubuntu.com/community/Installation/MinimalCD
 * vmPlayer (vmWare): https://my.vmware.com/web/vmware/downloads
