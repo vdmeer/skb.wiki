@@ -1,7 +1,6 @@
 == HowTo Pages ==
 * [[HowTo-Bash-AWK|Bash, TCSH, SED and AWK]]
 * [[HowTo-Conference-Workshop-Sessions|Sessions for Conferences and Workshops]]
-* [[HowTo-Eclipse|Eclipse Related]]
 * [[HowTo-Ubuntu-Configuration|Ubuntu Configuration]]
 * [[HowTo-Ubuntu-in-a-VBox|Ubunut in a VirtualBox or vmWare]]
 * [[HowTo-UTF-8-Support-in-Java-and-Console|UTF-8 support in Java and Console]]
